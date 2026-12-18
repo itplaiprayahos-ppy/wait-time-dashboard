@@ -1,0 +1,20 @@
+{
+  "name": "opd-wait-time-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API (read-only) ระยะเวลารอคอยผู้ป่วยนอก จาก HOSxP XE 4 (PostgreSQL)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js",
+    "export-sql": "node scripts/export-sql.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
